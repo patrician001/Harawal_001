@@ -1,0 +1,84 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "Music Analysis Application",
+  "main": "dist/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "test": "npx jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/patrician001/Moseiqi_003.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/patrician001/Moseiqi_003/issues"
+  },
+  "homepage": "https://github.com/patrician001/Moseiqi_003#readme",
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "genius-lyrics-api": "^3.2.1",
+    "keytar": "^7.9.0",
+    "ky": "^1.11.0",
+    "ky-universal": "^0.12.0",
+    "libsodium-wrappers": "^0.7.15",
+    "openai": "^5.23.1",
+    "opossum": "^9.0.0",
+    "pino": "^9.12.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-query": "^3.39.3",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@electron-toolkit/utils": "^4.0.0",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/jest": "^29.5.12",
+    "@types/keytar": "^4.4.0",
+    "@types/node": "^24.5.2",
+    "@types/pino": "^7.0.4",
+    "@types/react": "^19.1.15",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.4",
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.0.0",
+    "electron": "^38.2.0",
+    "electron-builder": "^26.0.12",
+    "electron-vite": "^4.0.1",
+    "jest": "^29.7.0",
+    "libsodium-wrappers-sumo": "^0.7.15",
+    "playwright": "^1.55.1",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7",
+    "wait-on": "^9.0.1"
+  },
+  "build": {
+    "appId": "com.electron.music-analysis-app",
+    "productName": "Music Analysis App",
+    "files": [
+      "dist/**"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "mac": {
+      "target": "dmg"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ]
+    }
+  }
+}
